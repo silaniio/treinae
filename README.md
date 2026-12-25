@@ -50,4 +50,4 @@ Não coloque senhas reais nem dados de alunos neste repositório.
 
 ## Autoria
 
-Desenvolvido por **[seu nome]**. Todos os direitos reservados.
+Desenvolvido por **instagram.com/silaniio**. Todos os direitos reservados.
